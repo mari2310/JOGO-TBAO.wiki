@@ -4,6 +4,7 @@ Esta seção apresenta um cronograma inicial para o projeto, destacando quais se
 ***
 
 | Fases -Marcos do Projeto  | Entregáveis                                  | Data de Início Prevista | Data de Término Prevista |
+| ------------------------- | -------------------------------------------- |------------------------ | ------------------------ |
 | Fase 1 - Ideia            | Ideia do projeto                             | semestre 1              | semestre 1               |
 | Fase 2 - Modelo de Negócio| Canva                                        | semestre 2              | semestre 2               |
 | Fase 3 - Protótipo        | Telas, personagens, ambientação, versão site | semestre 3              | semestre 3               |
